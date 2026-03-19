@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Cliente</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="container pequeno">
+    <h2>📝 CADASTRAR NOVO CLIENTE</h2>
+    
+    <form id="formCliente" onsubmit="event.preventDefault(); salvarCliente()">
+        <label>Nome completo *</label>
+        <input type="text" id="nome" placeholder="Digite o nome completo" required>
+        
+        <label>Telefone *</label>
+        <input type="text" id="telefone" placeholder="(00) 00000-0000" required onkeyup="formatarTelefone(this)">
+        
+        <label>Endereço</label>
+        <input type="text" id="endereco" placeholder="Rua, número, bairro">
+        
+        <div style="text-align: center; margin-top: 20px;">
+            <button type="submit" class="btn">💾 Salvar Cliente</button>
+            <button type="button" class="btn cancelar" onclick="voltar()">↩️ Cancelar</button>
+        </div>
+    </form>
+    
+    <div id="mensagem" class="mensagem"></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Clientes</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="container">
+    <h2>📊 LISTA DE CLIENTES</h2>
+    
+    <div class="barra-ferramentas">
+        <input type="text" id="busca" placeholder="Buscar por nome..." onkeyup="if(event.key === 'Enter') buscarClientes()">
+        <button onclick="buscarClientes()" class="btn">🔍 Buscar</button>
+        <button onclick="carregarClientes()" class="btn verde">📋 Todos</button>
+        <button onclick="novoCliente()" class="btn">➕ Novo</button>
+    </div>
+    
+    <div id="loading" class="carregando">🔄 Carregando clientes...</div>
+    
+    <table id="tabela" style="display: none;">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Telefone</th>
+                <th>Endereço</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="tabela-corpo"></tbody>
+    </table>
+    
+    <div id="sem-dados" class="sem-dados" style="display: none;">
+        Nenhum cliente encontrado
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+<script>
+    // Carregar clientes ao abrir a página
+    window.onload = carregarClientes;
+</script>
+</body>
+</html>

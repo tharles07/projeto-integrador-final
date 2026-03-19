@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Projeto Integrador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="container">
+    <h1>🏢 PROJETO INTEGRADOR</h1>
+    <h2>Sistema de Cadastro de Clientes</h2>
+    
+    <div class="menu">
+        <a href="cadastro-cliente.html" class="btn">➕ Novo Cliente</a>
+        <a href="dashboard.html" class="btn">📋 Listar Clientes</a>
+    </div>
+    
+    <div class="info-card">
+        <h3>📊 Status do Sistema</h3>
+        <p id="total" class="status-ok">Carregando...</p>
+        <p id="api-status" style="font-size: 14px; margin-top: 10px;">Verificando conexão...</p>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+<script>
+    // Inicializar página
+    window.onload = carregarStatusInicial;
+</script>
+</body>
+</html>
